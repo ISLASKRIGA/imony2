@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-text font-sans antialiased selection:bg-primary/20 selection:text-primary;
+  }
+}
+
+@layer utilities {
+  .ios-card {
+    @apply bg-surface rounded-2xl shadow-apple border border-white/40;
+  }
+
+  .ios-btn {
+    @apply active:scale-95 transition-all duration-200 ease-out;
+  }
+
+  .input-field {
+    @apply w-full bg-background border-none rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary/20 text-text transition-all duration-300 shadow-inner-light;
+  }
+
+  .btn-primary {
+    @apply bg-text text-white font-semibold py-3 px-6 rounded-full shadow-lg shadow-black/10 hover:bg-black/80 ios-btn flex items-center justify-center gap-2;
+  }
+
+  .glass-card {
+    /* Re-purposed for Light Mode Glass */
+    @apply bg-white/70 backdrop-blur-xl border border-white/40 shadow-sm rounded-3xl;
+  }
+
+  /* Hide scrollbar for Chrome, Safari and Opera */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Hide scrollbar for IE, Edge and Firefox */
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    /* IE and Edge */
+    scrollbar-width: none;
+    /* Firefox */
+  }
+}
